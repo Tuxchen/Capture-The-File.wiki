@@ -1,0 +1,2 @@
+Capture The File (CTF) is a simple hacking game. You can invite maximal 20 hackers to connect to this server and they have to find the wincode. With the "win" command, the hackers can send the wincode to the server to get the reward.
+The default wincode is: §§§!iMpOsSiBlE_!_wInCoDe!§§§
